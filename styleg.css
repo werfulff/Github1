@@ -1,0 +1,104 @@
+.header {
+    background-color: #921010;
+    color: white;
+    padding: 1rem 0;
+    height: 171px;
+}
+body {
+    font-family: 'Inter', sans-serif; /* свой-ва для шрифта текста */
+    line-height: 15px; /* меж. строчный интервал */
+    color: #ffffff; /* цвет текста */
+    background-color: #f8f9fa; /* цвет фона */
+    font-size: 45px;
+}
+.point-image{
+    top: 0;
+    right: 20px; 
+    position: absolute;
+}
+.log-image{
+    top: 10px; 
+    left: 10px;
+    position: absolute;
+}
+.anons-image{
+    position: absolute;
+    top: 290px;
+    width: 545px;
+    height: 363px;
+    left: 880px;
+}
+.result-image{
+    position: absolute;
+    top: 290px;
+    width: 525px;
+    height: 524px;
+    left: 150px;
+}
+.time-image{
+    position: absolute;
+    top: 60px;
+    width: 467px;
+    height: 105px;
+    left: 510px;
+}
+.main{
+    background-color: #000000;
+    color: white;
+    padding: 1rem 0;
+    height: 686px;
+}
+.nav-item {
+    cursor: pointer; /*  курсор мыши указатель (как на ссылках) */
+    padding: 0.5rem 1rem;
+    border-radius: 4px; /*скругление углов*/
+    transition: background-color 0.3s; /*плавное изменение фона за 0.3 секунды*/
+}
+.nav-item:hover { /* :hover - псевдокласс: стиль применяется при наведении курсора */
+    background-color: #921010;
+}
+.main .container { /* стиль применяется к элементам с классом container внутри header */
+    display: flex; /* Flexbox layout: элементы становятся гибкими
+    flex - используется при адаптивной верстке*/
+    justify-content: space-between; /* равномерное распределение: первый элемент слева, последний справа */
+    align-items: center; /* вертикальное выравнивание по центру */
+}
+.container { /* если хотим написать стили для созданного нами класса - контейнера 
+    обращаемся к нему через "." и имя */
+    max-width: 1200px; /* максимальная ширина */
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.footer {
+    background-color: #353535;
+    height: 41px;
+    color: #000000;
+    padding: 2rem 0;
+    font-size:large;
+    text-align: center;
+}
+.time{
+   font-family: 'Inter', sans-serif; /* свой-ва для шрифта текста */
+    line-height: 15px; /* меж. строчный интервал */
+    color: #ffffff; /* цвет текста */
+    font-size: 25px; 
+     position: absolute;
+    top: 40px;
+    left: 635px;
+}
+.btn {
+    background-color: #c54f28;
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    font-size: 1.1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    position: absolute;
+    top: 100px;
+    left: 150px;
+}
+.btn:hover {
+    background-color: #c0392b;
+}
